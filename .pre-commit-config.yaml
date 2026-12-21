@@ -182,14 +182,14 @@ repos:
 
   # various other formatters
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks.git
-  rev: v2.16.0
+  rev: v2.17.0
   hooks:
   - id: pretty-format-yaml
     args: [--autofix, --preserve-quotes]
 
   # validate JSON/YAML schemas
 - repo: https://github.com/sirosen/check-jsonschema
-  rev: 0.39.0
+  rev: 0.40.0
   hooks:
   - id: check-github-workflows
   - id: check-dependabot
